@@ -3,7 +3,7 @@
 A modular REST backend for community events, seat-count based ticket booking and role-based event organisation.
 
 - **Live URL:** `https://b8-l2-assignment-2.vercel.app/`
-- **Interview video:** `<add your Google Drive / YouTube (unlisted) link here>`
+- **Interview video:** `https://drive.google.com/file/d/1HrFvv6xr8W_W3GZeiBi-THVH2wHogp-3/view?usp=sharing`
 
 ## Tech stack
 
