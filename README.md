@@ -124,4 +124,4 @@ Own bookings only, newest first, each with nested `event: { id, title, date, loc
 
 ## Interview video
 
-Questions answered: _(list the two you chose)_ — link: `<video link>`
+Questions answered: Question No. 01 and 02 and the answer link is :  `https://drive.google.com/file/d/1HrFvv6xr8W_W3GZeiBi-THVH2wHogp-3/view?usp=sharing`
